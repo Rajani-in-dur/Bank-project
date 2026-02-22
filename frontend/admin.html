@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kodbank - Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container admin-container">
+        <div class="dashboard-box">
+            <h1>Admin Panel</h1>
+            <button id="viewAllUsersBtn" class="balance-btn">View All Users</button>
+            
+            <div id="usersDisplay" class="hidden">
+                <h2>All Users</h2>
+                <div id="usersList"></div>
+            </div>
+
+            <div class="transfer-section">
+                <h2>Update User Balance</h2>
+                <form id="updateBalanceForm">
+                    <input type="number" id="userId" placeholder="User ID" required>
+                    <input type="number" id="newBalance" placeholder="New Balance" min="0" step="0.01" required>
+                    <button type="submit">Update Balance</button>
+                </form>
+            </div>
+
+            <div class="transfer-section">
+                <h2>Delete User</h2>
+                <form id="deleteUserForm">
+                    <input type="number" id="deleteUserId" placeholder="User ID" required>
+                    <button type="submit" style="background: linear-gradient(135deg, #f5576c 0%, #f093fb 100%);">Delete User</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

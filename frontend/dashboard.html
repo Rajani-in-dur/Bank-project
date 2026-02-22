@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kodbank - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="dashboard-box">
+            <h1>Welcome to Kodbank</h1>
+            <button id="checkBalanceBtn" class="balance-btn">Check Balance</button>
+            <div id="balanceDisplay" class="balance-display hidden">
+                <h2>Your Balance is: ₹<span id="balanceAmount"></span></h2>
+            </div>
+            
+            <div class="transfer-section">
+                <h2>Transfer Money</h2>
+                <form id="transferForm">
+                    <input type="text" id="receiverUsername" placeholder="Receiver Username" required>
+                    <input type="number" id="amount" placeholder="Amount" min="1" step="0.01" required>
+                    <button type="submit">Transfer</button>
+                </form>
+            </div>
+
+            <div class="transfer-section">
+                <h2>Transaction History</h2>
+                <button id="viewHistoryBtn" class="balance-btn">View History</button>
+                <div id="transactionHistory" class="hidden"></div>
+            </div>
+
+            <div class="transfer-section">
+                <h2>My Profile</h2>
+                <button id="viewProfileBtn" class="balance-btn">View Profile</button>
+                <div id="profileDisplay" class="hidden">
+                    <form id="updateProfileForm">
+                        <input type="text" id="profileUsername" placeholder="Username" readonly>
+                        <input type="email" id="profileEmail" placeholder="Email" required>
+                        <input type="tel" id="profilePhone" placeholder="Phone" required>
+                        <input type="password" id="profilePassword" placeholder="New Password (optional)">
+                        <button type="submit">Update Profile</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <canvas id="confetti"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
